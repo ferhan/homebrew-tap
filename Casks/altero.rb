@@ -1,6 +1,6 @@
 cask "altero" do
-  version "0.1.3"
-  sha256 "0b86508a4396f187017acb4ba5cead2429879e008117407853059ce2b0406d03"
+  version "0.1.4"
+  sha256 "789bf19c1a2127e4454f11c7dab9afbc959e3596f8d6b14e05ebc2fe4f578525"
 
   url "https://github.com/ferhan/Altero/releases/download/v#{version}/Altero-#{version}.dmg"
   name "Altero"
